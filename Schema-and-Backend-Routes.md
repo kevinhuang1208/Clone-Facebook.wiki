@@ -2,7 +2,7 @@
 
 ## Database Schema
 
-![Database Schema](https://raw.githubusercontent.com/chrisoney/character-feedback-wiki/main/assets/db_schema.png)
+![Database Schema](https://cdn.discordapp.com/attachments/1117948168353628201/1117948218546860072/Facebook-DB-schema.png)
 
 
 ## Backend Routes
@@ -27,48 +27,34 @@
 `DELETE /api/auth/`
 * Logs out a user
 
-### Systems
-`GET /api/systems/`
-* Returns the information for all systems
+### Posts
+`GET /api/posts/`
+* Returns the information for all posts
 
-`POST /api/systems/`
-* Creates a new system
+`POST /api/posts/`
+* Creates a new post
 
-`GET /api/systems/:id`
-* Returns the information for one system
+`GET /api/posts/:id`
+* Returns the information for one post
 
-`DELETE /api/systems/:id`
-* Deletes a system
+`PUT /api/posts/:id`
+* Edits the information for one post
 
-### Characters
-`GET /api/characters/`
-* Returns the information for all characters
-
-`POST /api/characters/`
-* Creates a new character
-
-`GET /api/characters/:id`
-* Returns the information for one character
-
-`PUT /api/characters/:id`
-* Edits the information for one character
-
-`DELETE /api/characters/:id`
-* Deletes a character
-
-`POST /api/characters/:id/comments/`
-* Creates a new comment for a specific character
+`DELETE /api/posts/:id`
+* Deletes a post
 
 ### Comments
-`PUT /api/comments/:id`
-* Edits a comment
+`GET /api/posts/:id/comments`
+* Returns all the comments associated with the post
 
-`DELETE /api/comments/:id`
+`POST /api/posts/:id/`
+* Creates a new comment
+
+`GET /api/posts/:id/comments/:id`
+* Returns the information for one comment
+
+`PUT /api/posts/:id/comments/:id`
+* Edits the information for one comment
+
+`DELETE /api/posts/:id/comments/:id`
 * Deletes a comment
-
-### Images
-`POST /api/images/`
-* Creates a new image
-
-`DELETE /api/images/:id`
-* Deletes an image
