@@ -59,6 +59,8 @@
 `DELETE /api/posts/:id/comments/:id`
 * Deletes a comment
 
+### Messages
+
 `GET /api/messages`
 * Returns all messages
 
