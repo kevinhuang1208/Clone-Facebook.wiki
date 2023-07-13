@@ -2,7 +2,7 @@
 
 ## Database Schema
 
-![Database Schema](https://cdn.discordapp.com/attachments/1117948168353628201/1118219548701757481/dbshema.PNG)
+![Database Schema](https://cdn.discordapp.com/attachments/1117948168353628201/1129194488678596719/image.png)
 
 
 ## Backend Routes
@@ -31,13 +31,13 @@
 `GET /api/posts/`
 * Returns the information for all posts
 
-`POST /api/posts/`
+`POST /api/posts/new`
 * Creates a new post
 
 `GET /api/posts/:id`
 * Returns the information for one post
 
-`PUT /api/posts/:id`
+`PUT /api/posts/:id/edit`
 * Edits the information for one post
 
 `DELETE /api/posts/:id`
@@ -58,3 +58,18 @@
 
 `DELETE /api/posts/:id/comments/:id`
 * Deletes a comment
+
+`GET /api/messages`
+* Returns all messages
+
+`GET /api/messages/:userid/messages`
+* Returns all messages associated with a user
+
+`POST /api/messages/new`
+* Creates a new message
+
+`PUT /api/messages/:id`
+* Edits the information for one message
+
+`DELETE /api/messages/:id/delete`
+* Deletes a message
